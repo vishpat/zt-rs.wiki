@@ -2,6 +2,7 @@
 ```
 cd ldap
 ./server.sh
+```
 
 ## Generate and add SSL certs to LDAP
 ```
